@@ -1,0 +1,1 @@
+{"$schema":"https://json-schema.org/draft/2020-12/schema","$id":"https://artifacts.trustinfrastructure.com/dev/cornerstone-wealth-dev/iv-f775e338-1968b78e/w3cSchema/cornerstone-org-id-1.1.json","title":"cornerstone_org_id","type":"object","properties":{"org_name":{"type":"string"},"org_email":{"type":"string"},"org_address":{"type":"string"}},"additionalProperties":false}
