@@ -3,9 +3,9 @@
   "capture_base": {
     "type": "spec/capture_base/1.0",
     "attributes": {
-      "org_name": "text",
-      "org_address": "text",
-      "org_email": "text"
+      "org_name": "Text",
+      "org_address": "Text",
+      "org_email": "Text"
     },
     "flagged_attributes": [
       "org_name",
