@@ -3,13 +3,13 @@
   "capture_base": {
     "type": "spec/capture_base/1.0",
     "attributes": {
-      "given_names": "text",
-      "family_name": "text",
+      "given_names": "Text",
+      "family_name": "Text",
       "birthdate": "DateTime",
-      "verified_email": "text",
-      "verified_phone": "text",
-      "cornerstone_user_id": "text",
-      "identity_evidence": "text"
+      "verified_email": "Text",
+      "verified_phone": "Text",
+      "cornerstone_user_id": "Text",
+      "identity_evidence": "Text"
     },
     "flagged_attributes": [
       "given_names",
